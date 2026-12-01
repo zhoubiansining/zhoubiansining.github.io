@@ -93,7 +93,7 @@
             <div>
               <h3 data-i18n="exp1Title">Research Intern, ZhipuAI</h3>
               <p data-i18n="exp1Body">
-                Research on LLM reasoning, post-training, and agents. Led work on process-rewarded tree search and later on self-training under low reward variance.
+                Research on LLM reasoning, post-training, and agents. Led work on process-rewarded tree search and later on unified self-training and value-guided search.
               </p>
             </div>
           </li>
@@ -130,13 +130,47 @@
 
         <ol class="pubs">
           <li class="pub lead" data-rep="true">
+            <h3>ReST-RL: Reinforcing LLM Reasoning through Unified Self-Training and Value-Guided Search</h3>
+            <p class="authors">
+              <span class="me">Sining Zhoubian</span>, Dan Zhang, Jie Tang
+            </p>
+            <span class="venue">NeurIPS 2026</span>
+            <span class="role" data-i18n="pubRestRlRole">First author</span>
+            <p data-i18n="pubRestRlNote">
+              Reshapes low-variance GRPO trajectories via partial-state restarts (ReST-GRPO), then pairs the policy with a learned value model to guide test-time search (VM-MCTS).
+            </p>
+            <p class="actions">
+              <a href="https://arxiv.org/abs/2508.19576" data-i18n="paper">Paper</a>
+              <a href="https://github.com/THUDM/ReST-RL" data-i18n="code">Code</a>
+              <a href="https://neurips.cc/media/neurips-2026/Slides/152832.pdf" data-i18n="slides">Slides</a>
+            </p>
+          </li>
+
+          <li class="pub lead" data-rep="true">
+            <h3>Deeper is Not Always Better: Mitigating the Alignment Tax via Confident Layer Decoding</h3>
+            <p class="authors">
+              <span class="me">Sining Zhoubian</span><sup>†</sup>, Xuanming Zhang<sup>†</sup>, Yuxuan Chen, Tianyi Tang, An Yang, Sean Du, Chujie Zheng, Fei Huang, Dayiheng Liu, Gao Huang, Jingren Zhou
+            </p>
+            <span class="venue venue-oral">EMNLP 2026 (Oral)</span>
+            <span class="role" data-i18n="pubConfRole">Equal contribution</span>
+            <p data-i18n="pubConfNote">
+              Shows that later layers can perturb already-refined predictions (an alignment tax) and selects a nearer layer at an entropy valley, with no extra training.
+            </p>
+            <p class="actions">
+              <a href="https://arxiv.org/abs/2606.21906" data-i18n="paper">Paper</a>
+              <a href="https://aclanthology.org/2026.emnlp-main.1086/" data-i18n="anthology">Anthology</a>
+              <a href="https://github.com/QwenLM/Confident-Decoding" data-i18n="code">Code</a>
+            </p>
+          </li>
+
+          <li class="pub lead" data-rep="true">
             <h3>Memory for Large Language Models</h3>
             <p class="authors">
               <span class="me">Sining Zhoubian</span>, Dan Zhang, Evgeny Kharlamov, Jie Tang
             </p>
             <span class="venue">arXiv 2026 · IEEE TPAMI (under review)</span>
-            <span class="role" data-i18n="pub1Role">First author</span>
-            <p data-i18n="pub1Note">
+            <span class="role" data-i18n="pubMemSurveyRole">First author</span>
+            <p data-i18n="pubMemSurveyNote">
               An architecture-centric taxonomy of LLM memory along representation, update, and persistence — a map of how models store, route, and consolidate information.
             </p>
             <p class="actions">
@@ -144,35 +178,20 @@
             </p>
           </li>
 
-          <li class="pub lead" data-rep="true">
-            <h3>Deeper is Not Always Better: Mitigating the Alignment Tax via Confident Layer Decoding</h3>
+          <li class="pub" data-rep="true">
+            <h3>Memory Tax: Dissecting the Net Value of Agent Memory</h3>
             <p class="authors">
-              Xuanming Zhang<sup>†</sup>, <span class="me">Sining Zhoubian</span><sup>†</sup>, Yuxuan Chen, Tianyi Tang, An Yang, Sean Du, Chujie Zheng, Fei Huang, Dayiheng Liu, Gao Huang, Jingren Zhou
+              Xuan He, <span class="me">Sining Zhoubian</span>, Ruozhen Yang, Yuhao Wen, Zhineng Wang, Yuyang Hu, Ke Yang, Yuyu Zhang, Ping Nie, Jiawei Han, ChengXiang Zhai
             </p>
-            <span class="venue">EMNLP 2026</span>
-            <span class="role" data-i18n="pub2Role">Equal contribution</span>
-            <p data-i18n="pub2Note">
-              Shows that later layers can perturb already-refined predictions (an alignment tax) and selects a nearer layer at an entropy valley, with no extra training.
+            <span class="venue">arXiv 2026</span>
+            <span class="role" data-i18n="pubMemTaxRole">Core contributor</span>
+            <p data-i18n="pubMemTaxNote">
+              Evaluates agent memory systems against direct retrieval, decomposing net gains into memory benefit and memory tax across faithfulness, accessibility, and backbone shifts.
             </p>
             <p class="actions">
-              <a href="https://arxiv.org/abs/2606.21906" data-i18n="paper">Paper</a>
-              <a href="https://github.com/QwenLM/Confident-Decoding" data-i18n="code">Code</a>
-            </p>
-          </li>
-
-          <li class="pub lead" data-rep="true">
-            <h3>ReST-RL: Achieving Accurate Code Reasoning of LLMs with Optimized Self-Training and Decoding</h3>
-            <p class="authors">
-              <span class="me">Sining Zhoubian</span>, Dan Zhang, Jie Tang
-            </p>
-            <span class="venue">arXiv 2025 · under review</span>
-            <span class="role" data-i18n="pub3Role">First author</span>
-            <p data-i18n="pub3Note">
-              Addresses GRPO's vanishing reward variance with ReST-GRPO data selection, then guides search at test time with a value model (VM-MCTS).
-            </p>
-            <p class="actions">
-              <a href="https://arxiv.org/abs/2508.19576" data-i18n="paper">Paper</a>
-              <a href="https://github.com/THUDM/ReST-RL" data-i18n="code">Code</a>
+              <a href="https://arxiv.org/abs/2610.34073" data-i18n="paper">Paper</a>
+              <a href="https://github.com/hexuan21/MemoryTax" data-i18n="code">Code</a>
+              <a href="https://hexuan21.github.io/MemoryTax/" data-i18n="page">Project</a>
             </p>
           </li>
 
@@ -182,8 +201,8 @@
               Dan Zhang, <span class="me">Sining Zhoubian</span>, Min Cai, Fengzu Li, Lekang Yang, Wei Wang, Tianjiao Dong, Ziniu Hu, Jie Tang, Yisong Yue
             </p>
             <span class="venue">ACL 2026 Findings</span>
-            <span class="role" data-i18n="pub4Role">Core contributor</span>
-            <p data-i18n="pub4Note">
+            <span class="role" data-i18n="pubDsbRole">Core contributor</span>
+            <p data-i18n="pubDsbNote">
               A benchmark for multi-step data-science agents, with a hierarchical Task–Function–Code evaluation that can be checked programmatically.
             </p>
             <p class="actions">
@@ -198,9 +217,9 @@
               Dan Zhang<sup>†</sup>, <span class="me">Sining Zhoubian</span><sup>†</sup>, Ziniu Hu<sup>†</sup>, Yisong Yue, Yuxiao Dong, Jie Tang
             </p>
             <span class="venue">NeurIPS 2024</span>
-            <span class="role" data-i18n="pub5Role">Equal contribution</span>
-            <p data-i18n="pub5Note">
-              Infers process rewards from final correctness and uses MCTS* to collect traces for iterative self-training. 500+ citations.
+            <span class="role" data-i18n="pubMctsRole">Equal contribution</span>
+            <p data-i18n="pubMctsNote">
+              Infers process rewards from final correctness and uses MCTS* to collect traces for iterative self-training. 600+ citations.
             </p>
             <p class="actions">
               <a href="https://arxiv.org/abs/2406.03816" data-i18n="paper">Paper</a>
@@ -215,8 +234,8 @@
               Dan Zhang, Ziniu Hu, <span class="me">Sining Zhoubian</span>, Zhengxiao Du, Kaiyu Yang, Zihan Wang, Yisong Yue, Yuxiao Dong, Jie Tang
             </p>
             <span class="venue">NeurIPS 2024 D&amp;B</span>
-            <span class="role" data-i18n="pub6Role">Core contributor</span>
-            <p data-i18n="pub6Note">
+            <span class="role" data-i18n="pubSciRole">Core contributor</span>
+            <p data-i18n="pubSciNote">
               A critic-and-revise pipeline for college-level scientific instruction data, used to train the SciGLM models.
             </p>
             <p class="actions">
@@ -231,8 +250,8 @@
               <span class="me">Sining Zhoubian</span>, Yuyang Wang, Zhihuan Jiang
             </p>
             <span class="venue">arXiv 2024</span>
-            <span class="role" data-i18n="pub7Role">First author</span>
-            <p data-i18n="pub7Note">An undergraduate study of rock image classification with residual networks.</p>
+            <span class="role" data-i18n="pubRockRole">First author</span>
+            <p data-i18n="pubRockNote">An undergraduate study of rock image classification with residual networks.</p>
             <p class="actions">
               <a href="https://arxiv.org/abs/2402.11831" data-i18n="paper">Paper</a>
             </p>
@@ -253,7 +272,7 @@
     </main>
 
     <footer class="footer">
-      <p data-i18n="footer">Sining Zhoubian · Last updated September 2026.</p>
+      <p data-i18n="footer">Sining Zhoubian · Last updated December 2026.</p>
     </footer>
 
     <script src="js/i18n.js"></script>
