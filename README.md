@@ -26,3 +26,4 @@ Open http://127.0.0.1:8080
 - Style: `css/style.css`
 - Photo: `images/avatar.jpg`
 - CV: `files/resume-en.pdf`
+- Personal introduction PPT (30-minute talk with speaker notes): Chinese `files/research-introduction-zh.pptx`, English `files/research-introduction-en.pptx`
