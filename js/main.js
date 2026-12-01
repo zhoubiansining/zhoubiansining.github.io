@@ -10,6 +10,10 @@
       const key = el.getAttribute("data-i18n");
       if (dict[key] != null) el.textContent = dict[key];
     });
+    document.querySelector('[data-i18n="introPpt"]')?.setAttribute(
+      "href",
+      `files/research-introduction-${lang === "zh" ? "zh" : "en"}.pptx`
+    );
     document.title =
       lang === "zh" ? "周卞思宁 · 清华大学" : "Sining Zhoubian · Tsinghua University";
     document.querySelectorAll(".lang-switch button").forEach((btn) => {
