@@ -28,6 +28,7 @@ html {
 #about,
 #experience,
 #publications,
+#patents,
 #honors {
   scroll-margin-top: 4.25rem;
 }
@@ -288,14 +289,16 @@ img {
 }
 
 .timeline h3,
-.pub h3 {
+.pub h3,
+.patent h3 {
   margin: 0 0 0.15rem;
   font-size: 1.02rem;
   font-weight: 650;
 }
 
 .timeline p,
-.pub p {
+.pub p,
+.patent p {
   margin: 0.2rem 0 0;
   color: var(--muted);
   font-size: 0.96rem;
@@ -338,17 +341,20 @@ img {
   color: var(--paper);
 }
 
-.pubs {
+.pubs,
+.patents {
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.pub {
+.pub,
+.patent {
   padding: 0.95rem 0.15rem;
 }
 
-.pub + .pub {
+.pub + .pub,
+.patent + .patent {
   border-top: 1px solid var(--line);
 }
 
@@ -362,7 +368,8 @@ img {
   display: none;
 }
 
-.pub h3 {
+.pub h3,
+.patent h3 {
   font-family: var(--serif);
   font-size: 1.12rem;
   font-weight: 600;
